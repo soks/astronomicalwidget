@@ -1,5 +1,8 @@
 # Tonight's Sky v2 — Open-Meteo clouds + 7Timer! seeing
 
+
+
+
 Minimal astronomical night forecast for an iframe in TablissNG. All presentation logic runs client-side, with no frontend dependencies.
 
 ## Design
